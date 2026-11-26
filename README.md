@@ -1,16 +1,32 @@
-## Hi there 👋
+### Frederico Forte
+**Full-Stack & Front-End Software Engineer** · São Paulo, Brazil · Bilingual (PT / EN)
 
-<!--
-**FredForte/FredForte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+10+ years building end-to-end digital products—from responsive web and cross-platform mobile interfaces to cloud backends and embedded firmware. Currently deepening systems engineering in C/C++ at **42 São Paulo**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected Production & Systems Work
+
+* **Franchise Ecosystem** *(Commercial — Private)*  
+  End-to-end software and IoT suite deployed across franchise branches: React check-in/booking totem integrated with legacy ERP APIs (Gendo), Flutter web/mobile staff & client apps, Supabase/PostgreSQL backend, and ESP32-S3 LVGL terminals with dynamic QR code rotation and weighted queue allocation.
+* **Spolus** *(Co-Founder & Product Engineer — Private)*  
+  Co-founded and led product engineering for a tech startup, shipping responsive web dashboards, cross-platform mobile applications, REST APIs, and connected hardware products.
+* **Open-Source Firmware & Hardware** *(Public)*  
+  Creator of [`zmk-joystick`](https://github.com/FredForte/zmk-joystick) (analog joystick input module for ZMK wireless keyboard firmware in C / Zephyr RTOS) and custom ergonomic split-keyboard hardware/firmware.
+* **42 São Paulo** *(Systems Engineering)*  
+  Low-level C/C++ programming, networking, memory management, and Unix systems architecture.
+
+---
+
+### Core Stack
+
+* **Front-End & Mobile:** React, TypeScript, JavaScript, HTML/CSS, Flutter, Responsive UI/UX, Design Systems
+* **Back-End & Data:** Supabase, PostgreSQL, REST APIs, Third-Party Integrations
+* **Systems & Embedded:** C, C++, ESP32-S3, FreeRTOS, LVGL, ZMK / Zephyr RTOS
+* **Workflow:** Git, CI/CD (GitHub Actions), Docker, Domain-Driven Design, Regression Testing, Performance Profiling
+
+---
+
+### Connect
+
+* [LinkedIn](https://www.linkedin.com/in/frederico-fort)
